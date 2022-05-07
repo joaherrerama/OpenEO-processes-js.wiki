@@ -1,0 +1,12 @@
+> Stats
+* max 
+* min
+* mean
+* median
+* Mode
+> rast-opt
+* Sum
+* Subtract
+* Multiply
+* Divide
+> Data-cube
