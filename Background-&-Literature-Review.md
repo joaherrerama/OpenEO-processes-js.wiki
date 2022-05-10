@@ -7,7 +7,7 @@ developer can find for this programming language are oriented to the visualizati
 
 Additionally, within OpenEO infrastructure there are defined processes for EO data manipulation that enables to shortcut the processes’ logic, however the challenge comes in the reading, processing, and visualization of EO data formats directly on side (Client-side). Even though this project currently has components and interoperability with many languages, when it comes to browser processes, the component partially developed. For the reasons established before, the presented project seeks to present a prototype of a Javascript library to run EO processes based on OpenEO processes logic.
 
-### Literature Review
+## Literature Review
 
 Web GIS platforms has become popular in recent years, platforms such as Google Maps, Uber, Waze have been generating impact in daily basis activities [12]. However, one side of these rising are the monitoring systems for environmental variables, which implies the performance of EO data processing, and the widely accessible and usable data. [8]
 
@@ -24,7 +24,7 @@ the portability of the platform [14].
 
 Moreover, there are a few libraries to process geodata using JavaScript. Turf.js is an opensource library for advance geospatial analysis operations to be performed in the browser, however, the focus of Turf lies on vectorial data, and vector data management, the library allows formats such as GeoJson, WTK, CSV, SHP [4]. Unfortunately, raster data is not supported by the library, an alternative for it might be Geoblaze, the library works as a raster processing engine written in JavaScript, the library allow used to base basic operation on Geotiff formats. The library run different operations from basic statistics (min, max, mean, mode) to band arithmetic and histogram generation using JavaScript versatility for browser or sever environment (node.js)[2]
 
-### Bibliography
+## Bibliography
 
 ```
 [1] Alan MacEachren Anthony C. Robinson.GEOG 583 Geospatial System Analysis and De-
