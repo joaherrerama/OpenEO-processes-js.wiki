@@ -1,8 +1,0 @@
-## Background
-
-Whilst the world is going through a wave of technological innovation and growth, EO data is not an exception. The emergence of platforms such as GEE, SEPAL allows the democratization of information accessing [13]. However, there is a gap when it comes to manipulate data in the browser or in web programming language. Although, there are platforms that allow information management, most of them are based in client—server side transactions and most of the processing performance is executed by the server side. This implies the existence of few scripting libraries for EO data manipulation on the client side.
-
-JavaScript (JS) is a top leader scripting language for User Interfaces in web applications. In the GIS context, Google Maps, Esri’s ArcGIS API and leading open source web map such as OpenLayers, Mapbox and leaflet are based on JavaScript [1]. However, the libraries and tools a
-developer can find for this programming language are oriented to the visualization and interaction on UI, but few examples focus on processing.
-
-Additionally, within OpenEO infrastructure there are defined processes for EO data manipulation that enables to shortcut the processes’ logic, however the challenge comes in the reading, processing, and visualization of EO data formats directly on side (Client-side). Even though this project currently has components and interoperability with many languages, when it comes to browser processes, the component partially developed. For the reasons established before, the presented project seeks to present a prototype of a Javascript library to run EO processes based on OpenEO processes logic.
